@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="player">
+    <img id="cover" src="./covers/song1.png" alt="Song Cover" style="width:200px;height:200px;object-fit:cover;display:block;margin:auto;">
+    <h2 id="song-title">Select a song</h2>
+    <audio id="audio" preload="metadata"></audio>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="prev">⏮</button>
+      <button id="play">▶</button>
+      <button id="pause" style="display:none;">⏸</button>
+      <button id="next">⏭</button>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container" id="progress-container">
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <!-- Time -->
+    <div class="time">
+      <span id="current-time">0:00</span> / 
+      <span id="duration">0:00</span>
+    </div>
+
+    <!-- Volume -->
+    <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
+
+    <!-- Playlist -->
+    <ul id="playlist">
+      <li data-src="./Songs/Hangover_(Female)_.mp3" data-cover="./Cover songs/Cover1.jpeg">Hangover</li>
+      <li data-src="./Songs/Dil Diyan Gallan.mp3" data-cover="./Cover songs/Cover2.jpg">Dil Diyan Gallan</li>
+      <li data-src="./Songs/Balma (Khiladi_786).mp3" data-cover="./Cover songs/Cover3.jpeg">Balma (Khiladi 786)</li>
+      <li data-src="./Songs/Chittiyaan Kalaiyaan .mp3" data-cover="./Cover songs/Cover4.jpg">Chittiyaan Kalaiyaan</li>
+    </ul>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
